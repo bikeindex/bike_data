@@ -4,7 +4,7 @@ name,alternate_name,website,makes_frames,ebike_only,open_year,close_year,logo_ur
 333Fab,,http://www.333fab.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1410/www.333fab.com
 3G,,http://www.3gbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1125/www.3gbikes.com
 3rd Eye,,,,,,,
-3rensho,,,true,,,,
+3rensho,,,true,,,1995,
 3T,,https://us.3t.bike/en/,true,,1961,,https://files.bikeindex.org/uploads/Ma/375/us.3t.bike
 45North,,https://45nrth.com,,,2011,,https://files.bikeindex.org/uploads/Ma/376/45nrth.com
 4iiii,,https://4iiii.com/,,,2010,,https://files.bikeindex.org/uploads/Ma/1781/4iiii.com
@@ -52,9 +52,9 @@ Airdrop,,https://www.airdropbikes.com,true,,,,https://files.bikeindex.org/upload
 Aladdin,,,,,,,
 ALAN,,http://www.alanbike.it/,true,,1972,,https://files.bikeindex.org/uploads/Ma/24/www.alanbike.it
 Alchemy,,https://alchemybikes.com/,true,,2008,,https://files.bikeindex.org/uploads/Ma/1718/alchemybikes.com
-Alcyon,,,true,,,,
+Alcyon,,,true,,,1954,
 Alex,,https://alexrims.com/,,,,,https://files.bikeindex.org/uploads/Ma/388/alexrims.com
-Alexander Leutner & Co.,,,true,,1886,,
+Alexander Leutner & Co.,,,true,,1886,1923,
 Alien Bikes,,http://alienbikes.com/,true,,,,
 Alienation,,https://www.alienationbmx.com/,,,,,https://files.bikeindex.org/uploads/Ma/389/www.alienationbmx.com
 Alite Designs,,,,,,,
@@ -72,8 +72,8 @@ American Bicycle Group,,https://americanbicyclegroup.com/,true,,2000,,https://fi
 American Classic,,https://amclassic.com,,,1982,,https://files.bikeindex.org/uploads/Ma/391/amclassic.com
 American Flyer,,https://americanflyerbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2257/americanflyerbikes.com
 American Machine and Foundry,,,true,,1950,,
-American Star Bicycle,,,true,,1880,,
-AMF,,,true,,1950,1983,
+American Star Bicycle,,,true,,1880,1893,
+AMF,,,true,,1950,,
 Amflow,,https://www.amflowbikes.com,true,true,2023,,https://files.bikeindex.org/uploads/Ma/1891/www.amflowbikes.com
 Amigo Frameworks,,https://amigoframeworks.com,true,,,,https://files.bikeindex.org/uploads/Ma/2014/amigoframeworks.com
 Amoeba,,http://www.amoebaparts.com/,true,,,,
@@ -175,7 +175,7 @@ BCA,,https://www.bca.bike/,true,,2014,,https://files.bikeindex.org/uploads/Ma/41
 Beach Club,,https://beachclubbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2019/beachclubbikes.com
 Beachman,,https://beachmanbikes.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1850/beachmanbikes.com
 Bearclaw Bicycle Co.,,https://www.bearclawbicycleco.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1524/www.bearclawbicycleco.com
-Beater Bikes,,https://www.facebook.com/beaterbikes/,true,,,,https://files.bikeindex.org/uploads/Ma/1024/www.facebook.com
+Beater Bikes,,https://www.facebook.com/beaterbikes/,true,,,2014,https://files.bikeindex.org/uploads/Ma/1024/www.facebook.com
 Bee Cool,BeeCool,https://beecoolbikes.com,true,true,,,https://files.bikeindex.org/uploads/Ma/1946/beecoolbikes.com
 beixo,,http://www.beixo.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1368/www.beixo.com
 Belize,,https://belizebike.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1722/belizebike.com
@@ -225,7 +225,7 @@ Bird,,https://bird.co,true,true,,,https://files.bikeindex.org/uploads/Ma/2308/bi
 Bird Cycleworks,,,true,,,,
 Birdy,,https://www.birdybicycle.com/,true,,1995,,https://files.bikeindex.org/uploads/Ma/255/www.birdybicycle.com
 Biria,,http://www.biria.com/,true,,,,https://files.bikeindex.org/uploads/Ma/944/www.biria.com
-Birmingham Small Arms Company,,,true,,1880,,
+Birmingham Small Arms Company,,,true,,1880,1973,
 Bishop,,http://bishopbikes.com/,true,,2007,,https://files.bikeindex.org/uploads/Ma/1350/bishopbikes.com
 BiXS,,https://www.bixs.com,true,,2002,,https://files.bikeindex.org/uploads/Ma/1911/www.bixs.com
 Black Diamond,,,,,,,
@@ -263,7 +263,7 @@ Boombike,,,true,true,,,
 Boreal,,http://borealbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1304/borealbikes.com
 Borealis,Borealis Fat Bikes,http://www.fatbike.com/,true,,,2025,https://files.bikeindex.org/uploads/Ma/1305/www.fatbike.com
 Boreas Gear,,http://de.boreasgear.com/collections/bike,,,2010,,https://files.bikeindex.org/uploads/Ma/430/de.boreasgear.com
-Borile,,,true,,,,
+Borile,,,true,,,2001,
 Bosch,,https://www.bosch-ebike.com/,,,2009,,https://files.bikeindex.org/uploads/Ma/1678/www.bosch-ebike.com
 Bottecchia,,https://bottecchia.com,true,,1926,,https://files.bikeindex.org/uploads/Ma/49/bottecchia.com
 Boulder Bicycles,,,true,,,,
@@ -281,7 +281,7 @@ Bridge Bike Works,,https://www.bridgebikeworks.com,true,,,,https://files.bikeind
 Bridgestone,,http://www.bridgestone.com/,true,,1946,,https://files.bikeindex.org/uploads/Ma/53/www.bridgestone.com
 Brilliant Bicycle,,http://brilliant.co/,true,,2015,,https://files.bikeindex.org/uploads/Ma/1381/brilliant.co
 Brinks Locks,,https://www.brinkspadlocks.com/,,,,,https://files.bikeindex.org/uploads/Ma/1619/www.brinkspadlocks.com
-British Eagle,,,true,,,,
+British Eagle,,,true,,,1994,
 Broakland,,http://www.broakland.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1483/www.broakland.com
 Brodie,,https://www.brodiebicycles.com/,true,,1986,,https://files.bikeindex.org/uploads/Ma/1128/www.brodiebicycles.com
 Broke Bikes,,,true,,,,
@@ -290,14 +290,14 @@ Brooklyn Bicycle Co.,,http://www.brooklynbicycleco.com/,true,,2011,,https://file
 Brooks England LTD.,,http://www.brooksengland.com/,,,1866,,https://files.bikeindex.org/uploads/Ma/435/www.brooksengland.com
 Brother Cycles,,https://www.brothercycles.com/,true,,2010,,https://files.bikeindex.org/uploads/Ma/1587/www.brothercycles.com
 Browning,,,true,,,,
-Bruce Gordon Cycles,,,true,,,,
+Bruce Gordon Cycles,,,true,,,2018,
 Brunswick Corporation,,,true,,,,
 Brush Research,,https://brushresearch.com,,,,,https://files.bikeindex.org/uploads/Ma/436/brushresearch.com
 BSA,,https://bsa.in/,true,,1880,,https://files.bikeindex.org/uploads/Ma/1643/bsa.in
 BSD,,https://us.bsdforever.com/,,,1991,,https://files.bikeindex.org/uploads/Ma/437/us.bsdforever.com
 BSP,,http://www.bsp-fietsen.nl/,true,,,,https://files.bikeindex.org/uploads/Ma/1491/www.bsp-fietsen.nl
 BTCHN' Bikes,,https://www.btchnbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2017/www.btchnbikes.com
-Budnitz,,http://budnitzbicycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1265/budnitzbicycles.com
+Budnitz,,http://budnitzbicycles.com/,true,,,2020,https://files.bikeindex.org/uploads/Ma/1265/budnitzbicycles.com
 Buena Onda,,https://www.buenaondabikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2054/www.buenaondabikes.com
 Buff,,https://www.buff.com/,,,1992,,https://files.bikeindex.org/uploads/Ma/438/www.buff.com
 Buffalo Bicycles,World Bicycle Relief,https://worldbicyclerelief.org,true,,,,https://files.bikeindex.org/uploads/Ma/2055/worldbicyclerelief.org
@@ -315,7 +315,7 @@ C3STROM,,https://www.c3strom.com,true,true,,,https://files.bikeindex.org/uploads
 Cadex,,https://www.cadex-cycling.com,,,,,
 Caffelatex,,https://www.effettomariposa.eu/,,,,,https://files.bikeindex.org/uploads/Ma/442/www.effettomariposa.eu
 Cairn,Cairn Cycles,https://www.cairncycles.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2333/www.cairncycles.com
-Calcott Brothers,,,true,,1886,,
+Calcott Brothers,,,true,,1886,1926,
 Caletti,Caletti Cycles,https://caletticycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2455/caletticycles.com
 Calfee Design,,http://www.calfeedesign.com/,true,,1989,,https://files.bikeindex.org/uploads/Ma/59/www.calfeedesign.com
 California Springs,,,,,,,
@@ -356,7 +356,7 @@ Chariot,,http://www.thule.com/en-us/us/products/active-with-kids,true,,,,https:/
 Chase,,http://www.chasebicycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/454/www.chasebicycles.com
 Chater-Lea,,https://www.chaterlea.com/,,,1890,,https://files.bikeindex.org/uploads/Ma/70/www.chaterlea.com
 Checker Pig,,http://www.checker-pig.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1576/www.checker-pig.com
-Chicago Bicycle Company,,,true,,,,
+Chicago Bicycle Company,,,true,,,1997,
 Chiru,,https://www.chirubikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2058/www.chirubikes.com
 Chris King,,https://chrisking.com/,,,1976,,https://files.bikeindex.org/uploads/Ma/455/chrisking.com
 Christiania Bikes,,https://christianiabikesamerica.com,true,,1972,,https://files.bikeindex.org/uploads/Ma/1247/christianiabikes.com
@@ -377,7 +377,7 @@ Citizen Bike,,http://www.citizenbike.com/,true,,2006,,https://files.bikeindex.or
 City Bicycles Company,,http://citybicycleco.com,true,,,,https://files.bikeindex.org/uploads/Ma/937/citybicyclecocom.png
 Civia,,http://www.civiacycles.com,true,,2007,,https://files.bikeindex.org/uploads/Ma/372/wwwciviacyclescom.png
 Civilized Cycles,,https://commercial.civilizedcycles.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2284/commercial.civilizedcycles.com
-Clark-Kent,,,true,,1989,,
+Clark-Kent,,,true,,1989,1995,
 Claud Butler,,http://claudbutler.co.uk/,true,,1928,,https://files.bikeindex.org/uploads/Ma/76/claudbutler.co.uk
 Clean Bottle,,https://www.cleanbottle.com,,,2010,,https://files.bikeindex.org/uploads/Ma/457/www.cleanbottle.com
 Cleary Bikes,,https://www.clearybikes.com/,true,,2014,,https://files.bikeindex.org/uploads/Ma/1583/www.clearybikes.com
@@ -401,7 +401,7 @@ Conex,,https://www.connexchain.com/en.html,,,,,https://files.bikeindex.org/uploa
 Conor,,http://www.conorbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/978/www.conorbikes.com
 Continental,,https://www.continental-tires.com/bicycle,,,1892,,https://files.bikeindex.org/uploads/Ma/462/www.continental-tires.com
 Contour Sport,,,,,,,
-Convercycle,,http://www.convercycle.com,true,,2019,,https://files.bikeindex.org/uploads/Ma/1570/www.convercycle.com
+Convercycle,,http://www.convercycle.com,true,,2019,2023,https://files.bikeindex.org/uploads/Ma/1570/www.convercycle.com
 Conway,,https://www.conway-bikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2428/www.conway-bikes.com
 Cook Bros. Racing,,https://www.cookbrosracing.com,true,,1972,,https://files.bikeindex.org/uploads/Ma/1060/www.cookbrosracing.com
 Cooper Bikes,,http://www.cooperbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/936/wwwcooperbikescom.png
@@ -426,7 +426,7 @@ Crestline,,https://crestlinebikes.com,true,,,,https://files.bikeindex.org/upload
 Crew,,http://crewbikeco.com/,true,,2014,,https://files.bikeindex.org/uploads/Ma/1253/crewbikeco.com
 Critical Cycles,,,true,,,,
 Crossworx,,https://www.crossworx-cycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2060/www.crossworx-cycles.com
-CRUD,,https://www.crudproducts.com/,true,,1991,,https://files.bikeindex.org/uploads/Ma/468/www.crudproducts.com
+CRUD,,https://www.crudproducts.com/,,,1991,,https://files.bikeindex.org/uploads/Ma/468/www.crudproducts.com
 Crumpton,,http://www.crumptoncycles.com/,true,,2004,,https://files.bikeindex.org/uploads/Ma/1348/www.crumptoncycles.com
 CRUSSIS,,https://www.crussis.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2338/www.crussis.com
 Crust Bikes,,https://www.crustbikes.com/,true,,2015,,https://files.bikeindex.org/uploads/Ma/1617/www.crustbikes.com
@@ -455,7 +455,7 @@ Cycle Kids,,https://kent.bike/collections/cycle-kids-bikes,true,,,,https://files
 Cycle Stuff,,,,,,,
 CycleAware,,https://cycleaware.com/,,,,,https://files.bikeindex.org/uploads/Ma/474/cycleaware.com
 CycleOps,,https://www.cycleops.com/catalog/smart-trainers,,,,,https://files.bikeindex.org/uploads/Ma/475/www.cycleops.com
-CyclePro,,,true,,,,
+CyclePro,,,true,,,2013,
 Cycles Fanatic,,http://www.cyclesfanatic.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1291/www.cyclesfanatic.com
 Cycles Follis,,,true,,1903,2007,
 Cycles Toussaint,,http://www.cyclestoussaint.com/,true,,2012,,https://files.bikeindex.org/uploads/Ma/1385/www.cyclestoussaint.com
@@ -475,7 +475,7 @@ Dahon,,http://www.dahon.com/,true,,1982,,https://files.bikeindex.org/uploads/Ma/
 DAJO,,,,,,,
 Dartmoor,,https://dartmoor-bikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1591/dartmoor-bikes.com
 Das-Kit,,https://magnumbikes.com/products/magnum-low-rider-1-0,,true,,,https://files.bikeindex.org/uploads/Ma/1939/magnumbikes.com
-Davidson,,http://davidsonbicycles.com/,true,,1973,,https://files.bikeindex.org/uploads/Ma/1219/davidsonbicycles.com
+Davidson,,http://davidsonbicycles.com/,true,,1973,2014,https://files.bikeindex.org/uploads/Ma/1219/davidsonbicycles.com
 Dawes Cycles,,http://www.dawescycles.com/,true,,1926,,https://files.bikeindex.org/uploads/Ma/93/www.dawescycles.com
 Day 6,,https://day6bikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2307/day6bikes.com
 Daymak,,https://daymak.com/,true,true,2002,,https://files.bikeindex.org/uploads/Ma/1910/daymak.com
@@ -490,9 +490,9 @@ Deco,,,true,,,,
 Deda Elementi,,http://www.dedaelementi.com/en/,,,,,https://files.bikeindex.org/uploads/Ma/482/www.dedaelementi.com
 DeFeet,,https://defeet.com/,,,1992,,https://files.bikeindex.org/uploads/Ma/483/defeet.com
 Deity,,http://www.deitycomponents.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1008/www.deitycomponents.com
-Dekerf,,https://dekerf.com,true,,,,
+Dekerf,,https://dekerf.com,true,,,2006,
 Del Sol,,https://harobikes.com/pages/delsol,true,,,,https://files.bikeindex.org/uploads/Ma/1131/harobikes.com
-Della Santa,,http://dellasanta.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1346/dellasanta.com
+Della Santa,,http://dellasanta.com/,true,,,2019,https://files.bikeindex.org/uploads/Ma/1346/dellasanta.com
 Delta,,https://designbydelta.com/,,,,,https://files.bikeindex.org/uploads/Ma/484/designbydelta.com
 Deluxe,,https://deluxecycles.nyc/,,,2014,,https://files.bikeindex.org/uploads/Ma/485/deluxecycles.nyc
 Demolition,,https://demolitionparts.com/,,,,,https://files.bikeindex.org/uploads/Ma/486/demolitionparts.com
@@ -532,7 +532,7 @@ DJI,,https://www.dji.com,true,true,2024,,https://files.bikeindex.org/uploads/Ma/
 DK Bikes,,http://www.dkbicycles.com/,true,,1979,,https://files.bikeindex.org/uploads/Ma/1132/www.dkbicycles.com
 DMR Bikes,,http://www.dmrbikes.com/,true,,1995,,https://files.bikeindex.org/uploads/Ma/496/www.dmrbikes.com
 DNP,,https://dnpgears.webnode.com/about-us/,,,,,https://files.bikeindex.org/uploads/Ma/497/dnpgears.webnode.com
-Dobermann,,http://dobermannbikes.blogspot.com,true,,,,https://files.bikeindex.org/uploads/Ma/1/dobermannbikes.blogspot.com
+Dobermann,,http://dobermannbikes.blogspot.com,true,,,2011,https://files.bikeindex.org/uploads/Ma/1/dobermannbikes.blogspot.com
 Dodici Milano,,https://www.facebook.com/dodicicicli/,true,,,,https://files.bikeindex.org/uploads/Ma/967/www.facebook.com
 Doheny,,https://dohenybike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/1957/dohenybike.com
 Dolan,Terry Dolan,http://www.dolan-bikes.com/,true,,1980,,https://files.bikeindex.org/uploads/Ma/1057/www.dolan-bikes.com
@@ -552,7 +552,7 @@ Dwmeigi,,https://dwmeigi.com,true,true,,,https://files.bikeindex.org/uploads/Ma/
 Dynacraft,,http://www.dynacraftbike.com/,true,,1984,,https://files.bikeindex.org/uploads/Ma/121/www.dynacraftbike.com
 Dynalion,,https://www.dynalion.com,true,,,,https://files.bikeindex.org/uploads/Ma/2299/www.dynalion.com
 Dynamic Bicycles,,http://www.dynamicbicycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1208/www.dynamicbicycles.com
-Dyno,,,true,,1982,,
+Dyno,,,true,,1982,2004,
 DYU,,https://dyucycle.com,true,,,,https://files.bikeindex.org/uploads/Ma/1669/www.fwheel.cc
 DZ Nuts,,https://www.dz-nuts.com/,,,,,https://files.bikeindex.org/uploads/Ma/501/www.dz-nuts.com
 E Ride Pro,,https://www.eridepro.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1803/www.eridepro.com
@@ -587,9 +587,9 @@ EGO Movement,,https://egomovement.com/,true,,2015,,https://files.bikeindex.org/u
 EighthInch,,https://www.facebook.com/EighthInch/,true,,,,https://files.bikeindex.org/uploads/Ma/1090/wwweighthinchcom.png
 Ejoe,E-Joe,https://ejoebikes.com,true,true,2008,,https://files.bikeindex.org/uploads/Ma/1962/ejoebikes.com
 EK USA,,,,,,,
-Elby,,,true,true,,,
+Elby,,,true,true,,2020,
 Electra,,http://www.electrabike.com/,true,,1993,,https://files.bikeindex.org/uploads/Ma/125/www.electrabike.com
-Electric Bike Technologies,,https://electricbiketechnologies.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1610/electricbiketechnologies.com
+Electric Bike Technologies,,https://electricbiketechnologies.com/,true,true,,2018,https://files.bikeindex.org/uploads/Ma/1610/electricbiketechnologies.com
 Elephant Bikes,,https://www.elephantbikes.com,true,,,,
 Elevn Technologies,,http://elevnracing.com/,,,,,https://files.bikeindex.org/uploads/Ma/510/elevnracing.com
 Elite BMX,EliteBMX,https://elitebmxbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1980/elitebmxbikes.com
@@ -646,7 +646,7 @@ Eveready,,,,,,,
 Evil,,http://www.evil-bikes.com,true,,2008,,https://files.bikeindex.org/uploads/Ma/1048/wwwevilbikescom.png
 Evo,,http://evobicycle.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1389/evobicycle.com
 Evolve,,https://www.rideevolve.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2274/www.rideevolve.com
-eVox,,,true,,,,
+eVox,,,true,,,2018,
 EVS Sports,,https://www.evs-sports.com/,,,,,https://files.bikeindex.org/uploads/Ma/523/www.evs-sports.com
 Excess Components,,http://www.excessbmx.com/,,,,,https://files.bikeindex.org/uploads/Ma/524/www.excessbmx.com
 Excursion,,,true,true,,,
@@ -657,7 +657,7 @@ eZip,,,true,,,,
 Factor,,https://factorbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1633/factorbikes.com
 Faggin,,http://www.fagginbikes.com/en,true,,,,https://files.bikeindex.org/uploads/Ma/1259/www.fagginbikes.com
 Fahrbike,,https://fahrbike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/1971/fahrbike.com
-Failure,,https://www.facebook.com/FailureBikes/,true,,,,https://files.bikeindex.org/uploads/Ma/1009/www.facebook.com
+Failure,,https://www.facebook.com/FailureBikes/,true,,,2016,https://files.bikeindex.org/uploads/Ma/1009/www.facebook.com
 Fairdale,,http://fairdalebikes.com/,true,,2011,,https://files.bikeindex.org/uploads/Ma/526/fairdalebikes.com
 Fairlight,,https://fairlightcycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1589/fairlightcycles.com
 Fairweather,,https://bluelug.com/en/contents/fairweather/,true,,,,https://files.bikeindex.org/uploads/Ma/2021/bluelug.com
@@ -667,12 +667,12 @@ Falkenjagd,,,true,,,,
 Fanatik,,https://www.fanatikbike.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1628/www.fanatikbike.com
 Fantic,,https://www.fantic.com/,true,,2015,,https://files.bikeindex.org/uploads/Ma/1720/www.fantic.com
 Fara,Fara Cycling,https://faracycling.com,true,,,,https://files.bikeindex.org/uploads/Ma/2343/faracycling.com
-Faraday,,http://www.faradaybikes.com/,true,,2012,,https://files.bikeindex.org/uploads/Ma/1256/www.faradaybikes.com
+Faraday,,http://www.faradaybikes.com/,true,,2012,2019,https://files.bikeindex.org/uploads/Ma/1256/www.faradaybikes.com
 Farets Bicycles,,https://www.faretsbicycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2022/www.faretsbicycles.com
 Fast Wax,,https://www.skifastwax.com,,,,,https://files.bikeindex.org/uploads/Ma/528/www.skifastwax.com
 Fat Chance,,https://fatchance.bike,true,,,,https://files.bikeindex.org/uploads/Ma/2069/fatchance.bike
 Fat City Cycles,,,true,,1982,,
-Fatback,,http://fatbackbikes.com/,true,,2007,,https://files.bikeindex.org/uploads/Ma/1056/fatbackbikes.com
+Fatback,,http://fatbackbikes.com/,true,,2007,2021,https://files.bikeindex.org/uploads/Ma/1056/fatbackbikes.com
 FattE-Bikes,,https://fattebikes.com/,true,,2017,,https://files.bikeindex.org/uploads/Ma/1706/fattebikes.com
 Fausto Coppi,,,true,,,,
 Favorite,,https://www.favoritebikes.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2240/www.favoritebikes.com
@@ -703,13 +703,13 @@ Fission,,https://fissioncycles.com,true,true,,,https://files.bikeindex.org/uploa
 Fit bike Co.,Fitbikeco,https://fitbikeco.com/,true,,2000,,https://files.bikeindex.org/uploads/Ma/353/fitbikeco.com
 Fito,,http://fitobikes.com,true,,,,
 Fizik,,https://www.fizik.com/us_en/,,,1996,,https://files.bikeindex.org/uploads/Ma/535/www.fizik.com
-Flaunt,,,true,,,,
+Flaunt,,,true,,,2023,
 Fleet Velo,,,true,,,,
 Fleetwing,,,true,,,,
 Flybikes,,https://www.flybikes.com/,true,,1999,,https://files.bikeindex.org/uploads/Ma/536/www.flybikes.com
 Flyer,,https://www.flyer-bikes.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2425/www.flyer-bikes.com
 Flying Pigeon,,http://flyingpigeon-la.com/,true,,1950,,https://files.bikeindex.org/uploads/Ma/141/flyingpigeon-la.com
-Flying Scot,,http://www.flying-scot.com/core/welcome.html,true,,1901,1982,https://files.bikeindex.org/uploads/Ma/142/www.flying-scot.com
+Flying Scot,,http://www.flying-scot.com/core/welcome.html,true,,1901,1991,https://files.bikeindex.org/uploads/Ma/142/www.flying-scot.com
 FLYPKIN,,https://flypkin.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1857/flypkin.com
 Flyxii,,http://www.flyxii.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1378/www.flyxii.com
 Focale44,,http://www.focale44bikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/966/www.focale44bikes.com
@@ -718,7 +718,7 @@ Foes,Foes Racing,https://www.foesracing.com,true,,,,https://files.bikeindex.org/
 Foggle,,,,,,,
 Fokhan,,,true,,,,
 Foldee,,https://foldee.cc,true,,,,
-Folmer & Schwing,,,true,,,,
+Folmer & Schwing,,,true,,,1905,
 Fondriest,,http://www.fondriestbici.com,true,,,,https://files.bikeindex.org/uploads/Ma/1094/www.fondriestbici.com
 Foobike,,https://www.foobike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2272/www.foobike.com
 Forbidden Bikes,,https://forbiddenbike.com/,,,2019,,https://files.bikeindex.org/uploads/Ma/1749/forbiddenbike.com
@@ -730,8 +730,8 @@ Formula,,https://www.rideformula.com/,true,,1993,,https://files.bikeindex.org/up
 Forth,,https://forthbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2348/forthbikes.com
 Fortified,,https://www.facebook.com/fortifiedbike/,true,,,,https://files.bikeindex.org/uploads/Ma/1359/www.facebook.com
 Foundry Cycles,,http://foundrycycles.com/,true,,,,
-Fox,,https://www.ridefox.com/subhome.php,true,,1977,,https://files.bikeindex.org/uploads/Ma/540/www.ridefox.com
-Fram,,,true,,,,https://files.bikeindex.org/uploads/Ma/146/wsid9d3eghomepagetonlinede.png
+Fox,,https://www.ridefox.com/subhome.php,,,1977,,https://files.bikeindex.org/uploads/Ma/540/www.ridefox.com
+Fram,,,true,,,1980,https://files.bikeindex.org/uploads/Ma/146/wsid9d3eghomepagetonlinede.png
 Framebuilder Supply,,https://framebuildersupply.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1642/framebuildersupply.com
 FRAMED,,http://www.framedbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1269/www.framedbikes.com
 Frameworks,,https://rideframeworks.com,true,,,,https://files.bikeindex.org/uploads/Ma/1912/rideframeworks.com
@@ -766,7 +766,7 @@ G-Force,,https://g-forcebike.com,true,true,,,https://files.bikeindex.org/uploads
 G-Form,,https://g-form.com/,,,,,https://files.bikeindex.org/uploads/Ma/548/g-form.com
 Gamut,,https://www.facebook.com/gamutusa/,,,,,https://files.bikeindex.org/uploads/Ma/549/www.facebook.com
 Gamux,,https://www.gamuxbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2073/www.gamuxbikes.com
-Gardin,,,true,,,,
+Gardin,,,true,,,2002,
 Garmin,,https://www.garmin.com/en-US/,,,2006,,https://files.bikeindex.org/uploads/Ma/550/www.garmin.com
 Garneau,,http://www.louisgarneau.com,true,,1983,,https://files.bikeindex.org/uploads/Ma/637/louisgarneaucom.png
 Gary Fisher,,http://www.trekbikes.com/us/en/collections/gary_fisher/,true,,1983,2010,https://files.bikeindex.org/uploads/Ma/149/www.trekbikes.com
@@ -807,7 +807,7 @@ Globe,,http://www.specialized.com/us/en/bikes/globe,true,,,,https://files.bikein
 Gloria,,https://gloriacycling.com,true,,,,https://files.bikeindex.org/uploads/Ma/2076/gloriacycling.com
 GMC,,,true,,,,
 Gnargo Bike Co.,,https://gnargobikeco.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2077/gnargobikeco.com
-Gnome et Rhône,,,true,,1920,,
+Gnome et Rhône,,,true,,1920,1945,
 Goat Power Bikes,,https://www.goatpowerbikes.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1860/www.goatpowerbikes.com
 GOBike,ElectricGOBIKE,https://electricgobike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/1964/electricgobike.com
 Gocycle,,http://gocycle.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1396/gocycle.com
@@ -825,13 +825,13 @@ GOTRAX,,https://gotrax.com/,true,true,2017,,https://files.bikeindex.org/uploads/
 Grab On,,https://www.grabongrips.com/,,,1973,,https://files.bikeindex.org/uploads/Ma/562/www.grabongrips.com
 Grabber,,,true,,,,
 Graber,,,,,1974,,
-Graflex,,,true,,,,
+Graflex,,,true,,,1973,
 Granite Gear,,https://www.granitegear.com/,,,,,https://files.bikeindex.org/uploads/Ma/565/www.granitegear.com
 Granville,,https://granvillebikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/2470/granvillebikes.com
 Gravity,,http://www.bikesdirect.com/,true,,,,https://files.bikeindex.org/uploads/Ma/566/www.bikesdirect.com
 Green Light Cycle Ltd.,,https://www.facebook.com/GreenLightCycleLtd/,true,,,,https://files.bikeindex.org/uploads/Ma/1606/www.facebook.com
 Greenbike,,,true,,,,
-Greenfield,,,true,,,,
+Greenfield,,,,,,,
 Greenspeed,,http://www.greenspeed.com.au/,true,,1990,,https://files.bikeindex.org/uploads/Ma/1083/www.greenspeed.com.au
 Greenworks,,https://www.greenworkstools.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2184/www.greenworkstools.com
 Griff,,,true,true,,,
@@ -865,7 +865,7 @@ Happy Ebikes,,https://happyebikes.com,true,true,,,https://files.bikeindex.org/up
 HappyRun,,https://happyrunsports.com,true,true,,,https://files.bikeindex.org/uploads/Ma/1832/happyrunsports.com
 Hardrocx,,https://hardrocx.no/en,true,,1992,,https://files.bikeindex.org/uploads/Ma/832/hardrocx.no
 Haro,,http://www.harobikes.com,true,,1978,,https://files.bikeindex.org/uploads/Ma/105/harobikescom.png
-Harry Quinn,,,true,,,,
+Harry Quinn,,,true,,,1995,
 Harvey Cycle Works,,http://harveykevin65.wix.com/harveycycleworks,true,,,,https://files.bikeindex.org/uploads/Ma/1097/harveykevin65.wix.com
 Hasa,,http://www.hasa.com.tw/,true,,,,https://files.bikeindex.org/uploads/Ma/1181/www.hasa.com.tw
 Hase bikes,,http://hasebikes.com/,true,,1994,,https://files.bikeindex.org/uploads/Ma/163/hasebikes.com
@@ -883,7 +883,7 @@ Hercules Rodeado,,https://www.facebook.com/HerculesRoadeo,true,,,,https://files.
 Heritage,,http://www.heritagebicycles.com/,true,,2012,,https://files.bikeindex.org/uploads/Ma/995/heritage-logo.png
 Herkelmann,,http://www.herkelmannbikes.com/,true,,1985,,https://files.bikeindex.org/uploads/Ma/1216/www.herkelmannbikes.com
 Hero Cycles Ltd,,http://www.herocycles.com/,true,,1956,,https://files.bikeindex.org/uploads/Ma/169/www.herocycles.com
-Heron,,http://www.heronbicycles.com/,true,,,,
+Heron,,http://www.heronbicycles.com/,true,,,2016,
 Hetchins,,http://www.hetchins.org/,true,,1934,,https://files.bikeindex.org/uploads/Ma/171/www.hetchins.org
 Hexlox,,https://hexlox.com/,,,,,https://files.bikeindex.org/uploads/Ma/1594/hexlox.com
 Heybike,,https://www.heybike.com/,true,true,2021,,https://files.bikeindex.org/uploads/Ma/1759/www.heybike.com
@@ -908,7 +908,7 @@ Hitway,,https://hitway.us,true,true,2020,,https://files.bikeindex.org/uploads/Ma
 HJM,,https://hjmbike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2162/hjmbike.com
 Hobson Bicycle Seats,,http://www.easy-seats.com/hobson-easyseats.htm,,,,,https://files.bikeindex.org/uploads/Ma/580/www.easy-seats.com
 Hoffman,,http://hoffmanbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/951/hoffmanbikes.com
-Holdsworth,,https://www.planetx.co.uk/c/q/bikes/holdsworth-bikes,true,,1927,,https://files.bikeindex.org/uploads/Ma/174/www.planetx.co.uk
+Holdsworth,,https://www.planetx.co.uk/c/q/bikes/holdsworth-bikes,true,,1927,2023,https://files.bikeindex.org/uploads/Ma/174/www.planetx.co.uk
 Hollandia,,,true,,,,
 Honbike,Uni4,https://www.honbike.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1766/www.honbike.com
 Honda,,https://global.honda/en/,true,true,1948,,https://files.bikeindex.org/uploads/Ma/1761/global.honda
@@ -927,15 +927,15 @@ HubBub,,http://hubbubcustom.com/,true,,,,https://files.bikeindex.org/uploads/Ma/
 Hudski,,https://hudskibikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2024/hudskibikes.com
 Hudz,,,,,,,
 Huffy,,http://www.huffybikes.com,true,,1949,,https://files.bikeindex.org/uploads/Ma/175/huffybikescom.png
-Hufnagel,,http://www.hufnagelcycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1173/www.hufnagelcycles.com
+Hufnagel,,http://www.hufnagelcycles.com/,true,,,2016,https://files.bikeindex.org/uploads/Ma/1173/www.hufnagelcycles.com
 Humangear,,https://www.humangear.com/,,,,,https://files.bikeindex.org/uploads/Ma/587/www.humangear.com
-Humber,,http://en.wikipedia.org/wiki/Humber_(bicycle),true,,1868,,https://files.bikeindex.org/uploads/Ma/176/en.wikipedia.org
-Humble Frameworks,,http://www.humbleframeworks.cc,true,,,,https://files.bikeindex.org/uploads/Ma/954/wwwhumbleframeworkscc.png
+Humber,,http://en.wikipedia.org/wiki/Humber_(bicycle),true,,1868,1960,https://files.bikeindex.org/uploads/Ma/176/en.wikipedia.org
+Humble Frameworks,,http://www.humbleframeworks.cc,true,,,2017,https://files.bikeindex.org/uploads/Ma/954/wwwhumbleframeworkscc.png
 Hunt Bike Wheels,,https://www.huntbikewheels.cc/,,,2015,,https://files.bikeindex.org/uploads/Ma/1586/www.huntbikewheels.cc
 Hunt Bikes,,https://huntbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2080/huntbikes.com
 Hunter,,http://www.huntercycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/972/www.huntercycles.com
 Hurricane Components,,,,,,,
-Hurtu,,http://en.wikipedia.org/wiki/Hurtu,true,,,,https://files.bikeindex.org/uploads/Ma/177/en.wikipedia.org
+Hurtu,,http://en.wikipedia.org/wiki/Hurtu,true,,,1953,https://files.bikeindex.org/uploads/Ma/177/en.wikipedia.org
 Husqvarna,Husqvarna E-Bicycles,https://www.husqvarna-bicycles.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2351/www.husqvarna-bicycles.com
 Hutch,Hutch BMX,https://hutchbmx.com,true,,,,https://files.bikeindex.org/uploads/Ma/2313/hutchbmx.com
 Hutchinson,,https://www.hutchinsontires.com/en/home,,,1890,,https://files.bikeindex.org/uploads/Ma/589/www.hutchinsontires.com
@@ -951,10 +951,10 @@ ICE Trikes,Inspired Cycle Engineering,http://www.icetrikes.co/,true,,1999,,https
 IceToolz,,http://www.icetoolz.com/,,,,,https://files.bikeindex.org/uploads/Ma/594/www.icetoolz.com
 Ideal Bikes,,http://www.idealbikes.net/,true,,1955,,https://files.bikeindex.org/uploads/Ma/180/www.idealbikes.net
 Identiti,,http://www.identitibikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1070/www.identitibikes.com
-iGo Electric Bikes,,https://igoelectric.com/,true,true,2006,,https://files.bikeindex.org/uploads/Ma/1601/igoelectric.com
+iGo Electric Bikes,,https://igoelectric.com/,true,true,2006,2024,https://files.bikeindex.org/uploads/Ma/1601/igoelectric.com
 Incredibell,,,,,,,
 Independent Fabrication,,http://www.ifbikes.com/,true,,1995,,https://files.bikeindex.org/uploads/Ma/184/www.ifbikes.com
-Industrieverband Fahrzeugbau,,,true,,,,
+Industrieverband Fahrzeugbau,,,true,,,1990,
 Industry Nine,,https://industrynine.com/,,,,,https://files.bikeindex.org/uploads/Ma/597/industrynine.com
 Infini,,https://www.infini.tw/,,,2005,,https://files.bikeindex.org/uploads/Ma/598/www.infini.tw
 Infinity Cycle Works,,https://www.infinitycycleworks.com/product-category/bikes/,true,,,,https://files.bikeindex.org/uploads/Ma/1725/www.infinitycycleworks.com
@@ -970,15 +970,15 @@ Invanti,,https://www.invanti.com,true,true,,,https://files.bikeindex.org/uploads
 IRD,Interloc Racing Design,http://www.interlocracing.com/,,,,,https://files.bikeindex.org/uploads/Ma/1492/www.interlocracing.com
 Iride Bicycles,,http://www.irideusa.com/,true,,1919,,https://files.bikeindex.org/uploads/Ma/185/www.irideusa.com
 IRO Cycles,,http://www.irocycle.com,true,,,,https://files.bikeindex.org/uploads/Ma/938/www.irocycle.com
-Ironhorse Bicycles,Iron Horse Bikes,https://en.wikipedia.org/wiki/Iron_Horse_Bicycles,true,,1987,2009,https://files.bikeindex.org/uploads/Ma/116/www.ironhorsebikes.com
+Ironhorse Bicycles,Iron Horse Bikes,https://en.wikipedia.org/wiki/Iron_Horse_Bicycles,true,,1987,2012,https://files.bikeindex.org/uploads/Ma/116/www.ironhorsebikes.com
 iScooter,,https://iscooter.com/,true,true,2015,,https://files.bikeindex.org/uploads/Ma/1904/iscooter.com
 iSinwheel,,https://www.isinwheel.com/,true,true,2018,,https://files.bikeindex.org/uploads/Ma/1863/www.isinwheel.com
 Islabikes,,http://www.islabikes.com/,true,,2005,2023,https://files.bikeindex.org/uploads/Ma/1063/www.islabikes.com
 ISM,,https://ismseat.com/,,,,,https://files.bikeindex.org/uploads/Ma/601/ismseat.com
 Issimo Designs,,,,,,,
-Italvega,,http://en.wikipedia.org/wiki/Italvega,true,,1970,,https://files.bikeindex.org/uploads/Ma/186/en.wikipedia.org
+Italvega,,http://en.wikipedia.org/wiki/Italvega,true,,1970,1977,https://files.bikeindex.org/uploads/Ma/186/en.wikipedia.org
 Itera plastic bicycle,,https://en.wikipedia.org/wiki/Plastic_bicycle,true,,1980,1985,https://files.bikeindex.org/uploads/Ma/187/en.wikipedia.org
-Iver Johnson,,,true,,,,
+Iver Johnson,,,true,,,1993,
 Iverson,,,true,,,,
 IZIP,,https://www.izipelectric.com/sale.html,true,true,2005,,https://files.bikeindex.org/uploads/Ma/1278/www.izipelectric.com
 Izumi,,http://izumichain.co.jp/bicycle_e.html,,,,,https://files.bikeindex.org/uploads/Ma/1649/izumichain.co.jp
@@ -1001,7 +1001,7 @@ John Cherry bicycles,,http://www.sandsmachine.com/bp_chery.htm,true,,1990,,
 John Deere,,,true,,,,
 Johnny Loco,,http://www.JohnnyLoco.com,true,,,,https://files.bikeindex.org/uploads/Ma/1569/www.JohnnyLoco.com
 Jones Bikes,,https://www.jonesbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2025/www.jonesbikes.com
-Jorg & Olif,,,true,,,,https://files.bikeindex.org/uploads/Ma/1222/jorgandolifcom.png
+Jorg & Olif,,,true,,,2008,https://files.bikeindex.org/uploads/Ma/1222/jorgandolifcom.png
 Joulvert,,https://www.joulvert.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2210/www.joulvert.com
 Joyhis,,https://joyhis.shop,true,true,,,
 Joystar,,https://joystarbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2222/joystarbikes.com
@@ -1027,7 +1027,7 @@ Kelly,,https://www.kellybike.com/,true,,,,https://files.bikeindex.org/uploads/Ma
 Kellys Bicycles,,http://www.kellysbike.com/,true,,1991,,https://files.bikeindex.org/uploads/Ma/1116/www.kellysbike.com
 Kenda,,https://www.kendatire.com/en-us/,,,1962,,https://files.bikeindex.org/uploads/Ma/614/www.kendatire.com
 Kent,Kent International,https://kent.bike/,true,,,,https://files.bikeindex.org/uploads/Ma/193/kent.bike
-Kestrel,,http://www.kestrelbicycles.com/,true,,1986,,https://files.bikeindex.org/uploads/Ma/194/www.kestrelbicycles.com
+Kestrel,,http://www.kestrelbicycles.com/,true,,1986,2019,https://files.bikeindex.org/uploads/Ma/194/www.kestrelbicycles.com
 Keteles,,https://keteles.us,true,true,,,https://files.bikeindex.org/uploads/Ma/2200/keteles.us
 Kettler Alu-Rad,,https://www.kettler-alu-rad.de/gb/en/index.html,true,,1977,,https://files.bikeindex.org/uploads/Ma/1632/www.kettler-alu-rad.de
 Kettler USA,,https://www.kettlerusa.com/,true,,,,https://files.bikeindex.org/uploads/Ma/195/www.kettlerusa.com
@@ -1049,7 +1049,7 @@ Knolly,,http://knollybikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1
 Kocmo,,https://www.kocmo.de,true,,,,https://files.bikeindex.org/uploads/Ma/2084/www.kocmo.de
 Koga-Miyata,Koga,http://www.koga.com/koga_uk/,true,,1974,,https://files.bikeindex.org/uploads/Ma/20/www.koga.com
 Kogel,,https://www.kogel.cc/,,,2014,,https://files.bikeindex.org/uploads/Ma/1507/www.kogel.cc
-Kogswell Cycles,,,true,,2001,,
+Kogswell Cycles,,,true,,2001,2009,
 Kona,,http://www.konaworld.com/,true,,1988,,https://files.bikeindex.org/uploads/Ma/203/www.konaworld.com
 Kool Kovers,,https://www.koolkovers.com/,,,,,https://files.bikeindex.org/uploads/Ma/623/www.koolkovers.com
 Kool-Stop,,http://www.koolstop.com/,,,1977,,https://files.bikeindex.org/uploads/Ma/624/www.koolstop.com
@@ -1082,7 +1082,7 @@ Larry Vs Harry,,https://www.larryvsharry.com/,true,,,,https://files.bikeindex.or
 Last Bikes,,https://www.last-bikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2087/www.last-bikes.com
 Lattis,,https://lattis.io/,,,,,https://files.bikeindex.org/uploads/Ma/1545/lattis.io
 Lauf,,https://www.laufcycling.com/,true,,2010,,https://files.bikeindex.org/uploads/Ma/1726/www.laufcycling.com
-Laurin & Klement,,,true,,1896,1905,
+Laurin & Klement,,,true,,1896,,
 Lazer,,https://lazersport.us/,,,1980,,https://files.bikeindex.org/uploads/Ma/629/lazersport.us
 LDG,Livery Design Gruppe,http://liverydesigngruppe.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1230/liverydesigngruppe.com
 Le Petit Porteur,,https://www.lepetitporteur.com,true,,,,https://files.bikeindex.org/uploads/Ma/2088/www.lepetitporteur.com
@@ -1126,7 +1126,7 @@ Lotus,,http://vintagelotusbicycles.com/,true,,,,https://files.bikeindex.org/uplo
 Louis Garneau,,https://garneau.com/ca_en/bikes,true,,1983,,https://files.bikeindex.org/uploads/Ma/1727/garneau.com
 Louison Bobet,,,true,,,,
 LOW//,,http://lowbicycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1026/lowbicycles.com
-Luckeep,,https://luckeepbike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2158/luckeepbike.com
+Luckeep,,https://luckeepbike.com,true,true,,2025,https://files.bikeindex.org/uploads/Ma/2158/luckeepbike.com
 Luma Cycles,,https://lumacycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2090/lumacycles.com
 Luna Cycle,Luna,https://lunacycle.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2318/lunacycle.com
 Lynskey,,http://www.lynskeyperformance.com/,true,,2006,,https://files.bikeindex.org/uploads/Ma/1088/www.lynskeyperformance.com
@@ -1153,7 +1153,7 @@ Mango,,http://www.mangobikes.co.uk/,true,,2012,,https://files.bikeindex.org/uplo
 Manhattan,,http://www.manhattancruisers.com/,true,,,,https://files.bikeindex.org/uploads/Ma/969/www.manhattancruisers.com
 Manitou,,https://hayesbicycle.com/pages/manitou,,,1986,,https://files.bikeindex.org/uploads/Ma/640/hayesbicycle.com
 ManKind,,http://mankindbmx.com/,true,,2004,,https://files.bikeindex.org/uploads/Ma/1092/mankindbmx.com
-Mantis,,,true,,1981,,
+Mantis,,,true,,1981,1994,
 Manzanita Cycles,,https://manzanitacycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2030/manzanitacycles.com
 Map Bicycles,,http://www.mapbicycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1290/www.mapbicycles.com
 Maraton,,http://www.bikemaraton.com/,true,,,,https://files.bikeindex.org/uploads/Ma/993/www.bikemaraton.com
@@ -1206,7 +1206,7 @@ Merlin,,http://www.merlinbike.com/,true,,1986,,https://files.bikeindex.org/uploa
 Merman Bicycles,,https://mermanbicycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2097/mermanbicycles.com
 MetaBikes,,http://meta-bikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/988/meta-bikes.com
 Metrofiets,,http://www.718c.com/metrofiets,true,,2007,2018,https://files.bikeindex.org/uploads/Ma/1364/metrofietscom.png
-Micajah C. Henley,,,true,,,,
+Micajah C. Henley,,,true,,,1904,
 Micargi,,http://micargibicycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1165/micargibicycles.com
 Michael Blast,,https://www.michaelblast.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2442/www.michaelblast.com
 Miche,,https://www.miche.it/en/,,,,,https://files.bikeindex.org/uploads/Ma/650/www.miche.it
@@ -1234,13 +1234,13 @@ Momentum,,http://www.pedalmomentum.com/,true,,2009,,
 Monarc,Monarc Bikes,https://monarcbikes.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2423/monarcbikes.com
 Monark,,http://www.monarkexercise.se/,true,,,,https://files.bikeindex.org/uploads/Ma/87/www.monarkexercise.se
 Monday Motorbikes,,https://mondaymotorbikes.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2168/mondaymotorbikes.com
-Mondia,,http://en.wikipedia.org/wiki/Mondia,true,,1933,2003,https://files.bikeindex.org/uploads/Ma/230/en.wikipedia.org
+Mondia,,http://en.wikipedia.org/wiki/Mondia,true,,1933,,https://files.bikeindex.org/uploads/Ma/230/en.wikipedia.org
 Mondial,Atelier Olympia,https://www.atelierolympia.com,true,,,,https://files.bikeindex.org/uploads/Ma/2098/www.atelierolympia.com
-Mondonico,,,true,,,,
+Mondonico,,,true,,,2006,
 Mondraker,,http://www.mondraker.com/,true,,2001,,https://files.bikeindex.org/uploads/Ma/1263/www.mondraker.com
 Mongoose,,http://www.mongoose.com/,true,,,,https://files.bikeindex.org/uploads/Ma/118/www.mongoose.com
 Montague,,http://www.montaguebikes.com/,true,,1987,,https://files.bikeindex.org/uploads/Ma/656/www.montaguebikes.com
-Montgomery Ward,,,true,,,,
+Montgomery Ward,,,true,,,2001,
 Montra,,https://montra.in/,true,,,,https://files.bikeindex.org/uploads/Ma/1646/montra.in
 Monē Bikes,,https://www.monebikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/1937/www.monebikes.com
 Moon Cool,,https://www.mooncool.com/,,,,,https://files.bikeindex.org/uploads/Ma/1791/www.mooncool.com
@@ -1250,16 +1250,16 @@ Moots Cycles,,http://moots.com/,true,,1981,,https://files.bikeindex.org/uploads/
 Morralito,,https://www.morralitobikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2099/www.morralitobikes.com
 Mosaic,,http://mosaiccycles.com/,true,,2009,,https://files.bikeindex.org/uploads/Ma/1351/mosaiccycles.com
 Moser Cicli,,https://www.facebook.com/mosercicli/,true,,,,https://files.bikeindex.org/uploads/Ma/233/www.facebook.com
-Mosh,,,true,,1996,2003,
+Mosh,,,true,,1996,,
 Mosso,,http://www.mosso.com.tw/,true,,,,https://files.bikeindex.org/uploads/Ma/1302/www.mosso.com.tw
 Moth Attack,,http://mothattack.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1349/mothattack.com
 Motiv,,http://www.motivelectricbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/984/wwwmotivelectricbikescom.png
 Motobecane,,http://www.motobecane.com/,true,,,,
 Motrike,,https://www.motrike.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1702/www.motrike.com
-Moulden,,,true,,,,
+Moulden,,,true,,,2003,
 Moulton Bicycle,,http://www.moultonbicycles.co.uk/,true,,1962,,https://files.bikeindex.org/uploads/Ma/235/www.moultonbicycles.co.uk
 Mountain Cycles,,,true,,,,
-Mountainsmith,,https://mountainsmith.com/,true,,1979,,https://files.bikeindex.org/uploads/Ma/659/mountainsmith.com
+Mountainsmith,,https://mountainsmith.com/,,,1979,,https://files.bikeindex.org/uploads/Ma/659/mountainsmith.com
 Moustache bikes,,https://moustachebikes.com/en/,true,,2011,,https://files.bikeindex.org/uploads/Ma/1728/moustachebikes.com
 Movcan,,https://movcan.com/,true,true,2020,,https://files.bikeindex.org/uploads/Ma/1865/movcan.com
 Movin',,https://movinev.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1768/movinev.com
@@ -1271,10 +1271,10 @@ Muddy Fox,,http://www.muddyfoxusa.com/,true,,,,https://files.bikeindex.org/uploa
 Mukkpet,,https://www.mukkpetbike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2209/www.mukkpetbike.com
 Multijoy,,https://multijoy.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2276/multijoy.com
 Murf Electric Bikes,,https://murfelectricbikes.com,true,true,2016,,https://files.bikeindex.org/uploads/Ma/1992/murfelectricbikes.com
-Murray,,,true,,,,
+Murray,,,true,,,2004,
 MUSTcycle,Must,https://www.mustcycle.at,true,,,,https://files.bikeindex.org/uploads/Ma/2100/www.mustcycle.at
 Mutant Bikes,,http://www.mutantbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/664/www.mutantbikes.com
-Mutiny,,http://www.mutinybikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1067/www.mutinybikes.com
+Mutiny,,http://www.mutinybikes.com/,true,,,2026,https://files.bikeindex.org/uploads/Ma/1067/www.mutinybikes.com
 MVMT Bikes,,https://www.facebook.com/mvmtbikes,true,,,,https://files.bikeindex.org/uploads/Ma/1611/www.facebook.com
 Mzzk,,,true,,,,
 Müsing,Muesing,http://www.muesing-bikes.de/,true,,,,https://files.bikeindex.org/uploads/Ma/1361/www.muesing-bikes.de
@@ -1284,15 +1284,15 @@ Naked,,http://timetogetnaked.com/,true,,1998,,https://files.bikeindex.org/upload
 Nakto,,https://www.nakto.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1682/www.nakto.com
 Nantucket Bike Basket Company,,https://www.nantucketbikebaskets.com/,,,,,https://files.bikeindex.org/uploads/Ma/667/www.nantucketbikebaskets.com
 Narrak,,https://narrak-ebike.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/2444/narrak-ebike.com
-Nashbar,,http://Nashbar.com,true,,1974,,https://files.bikeindex.org/uploads/Ma/957/Nashbarcom.png
+Nashbar,,http://Nashbar.com,true,,1974,2018,https://files.bikeindex.org/uploads/Ma/957/Nashbarcom.png
 Nathan,,https://nathansports.com/,,,,,https://files.bikeindex.org/uploads/Ma/668/nathansports.com
 National,,,true,,,,
 Native,,,true,,,,
 NAVEE,,https://naveetech.com,true,true,2021,,https://files.bikeindex.org/uploads/Ma/1997/naveetech.com
-Nazca,,http://www.nazca-ligfietsen.nl/,true,,,,
+Nazca,,http://www.nazca-ligfietsen.nl/,true,,,2021,
 NCM eBikes,,https://ncmbikes.de/,true,,,,https://files.bikeindex.org/uploads/Ma/1592/ncmbikes.de
 Neil Pryde,,,true,,,,
-Nema,,,true,,,,
+Nema,,,,,,,
 NEMO,,,true,,,,
 Neobike,,http://www.allproducts.com/bike/neobike/,true,,1992,,https://files.bikeindex.org/uploads/Ma/241/www.allproducts.com
 Neodrives,Alber,https://www.neodrives.com/,,true,2012,,https://files.bikeindex.org/uploads/Ma/2011/www.neodrives.com
@@ -1364,7 +1364,7 @@ Opus,,https://www.opusbike.com/,true,,2000,,https://files.bikeindex.org/uploads/
 Oraimo,,,true,true,,,
 Orange Bikes,,http://www.orangebikes.co.uk/,true,,1988,,https://files.bikeindex.org/uploads/Ma/250/www.orangebikes.co.uk
 Orbea,,http://www.orbea.com/us-en/,true,,,,https://files.bikeindex.org/uploads/Ma/251/www.orbea.com
-Orbit,,http://www.orbit-cycles.co.uk/,true,,,,
+Orbit,,http://www.orbit-cycles.co.uk/,true,,,2023,
 Orfos,,https://www.orfos.us/,,,,,
 Organic Transit,,https://organictransit.com,true,true,,,
 Orient Bikes,,http://www.orient-bikes.gr/en,true,,,,https://files.bikeindex.org/uploads/Ma/252/www.orient-bikes.gr
@@ -1373,7 +1373,7 @@ Origin8,,https://www.origin8.bike/,true,,,,https://files.bikeindex.org/uploads/M
 Origine,,https://www.origine-cycles.com,true,,2012,,https://files.bikeindex.org/uploads/Ma/1913/www.origine-cycles.com
 Orro,,https://www.orrobikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2358/www.orrobikes.com
 Ortlieb,,https://www.ortlieb.com/,,,1982,,https://files.bikeindex.org/uploads/Ma/690/www.ortlieb.com
-Otis Guy,,http://www.otisguycycles.com/,true,,1982,,https://files.bikeindex.org/uploads/Ma/1347/www.otisguycycles.com
+Otis Guy,,http://www.otisguycycles.com/,true,,1982,2023,https://files.bikeindex.org/uploads/Ma/1347/www.otisguycycles.com
 Otso,,https://otsocycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1729/otsocycles.com
 Ottolock,,https://ottodesignworks.com/shop/ottolock,,,,,https://files.bikeindex.org/uploads/Ma/1672/ottodesignworks.com
 Oury,,https://www.lizardskins.com/oury,,,,,https://files.bikeindex.org/uploads/Ma/691/www.lizardskins.com
@@ -1421,14 +1421,14 @@ Pegasus,,https://www.pegasusbikes.us/,true,,,,https://files.bikeindex.org/upload
 Pegoretti,,https://dariopegoretti.com/,true,,1997,,https://files.bikeindex.org/uploads/Ma/1142/dariopegoretti.com
 Pelago,,https://pelagobicycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2032/pelagobicycles.com
 Penguin Brands,,,,,,,
-Penhale Bicycle Co.,,https://www.penhalebicycleco.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1605/www.penhalebicycleco.com
-Pereira,,http://pereiracycles.blogspot.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1189/pereiracycles.blogspot.com
+Penhale Bicycle Co.,,https://www.penhalebicycleco.com/,true,,,2023,https://files.bikeindex.org/uploads/Ma/1605/www.penhalebicycleco.com
+Pereira,,http://pereiracycles.blogspot.com/,true,,,2013,https://files.bikeindex.org/uploads/Ma/1189/pereiracycles.blogspot.com
 Performance,,http://www.performancebike.com/bikes,true,,1982,,https://files.bikeindex.org/uploads/Ma/1061/www.performancebike.com
 Performer,,https://www.performercycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1705/www.performercycles.com
 Pescroa,,,true,true,,,
 Peugeot,,https://cycles.peugeot.fr/,true,,1882,,https://files.bikeindex.org/uploads/Ma/102/cycles.peugeot.com
 Phantomgogo,Phantom GoGo,https://www.phantomgogo.com,true,true,,,https://files.bikeindex.org/uploads/Ma/1927/www.phantomgogo.com
-Phat Cycles,,http://www.phatcycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1062/www.phatcycles.com
+Phat Cycles,,http://www.phatcycles.com/,true,,,2018,https://files.bikeindex.org/uploads/Ma/1062/www.phatcycles.com
 Phatmoto,,,true,,,,
 Phil Wood,,https://phil-wood-co.myshopify.com/,,,1971,,https://files.bikeindex.org/uploads/Ma/707/phil-wood-co.myshopify.com
 Phillips Cycles,,,true,,,,
@@ -1455,7 +1455,7 @@ Polarna,,,true,true,,,
 Pole,Pole Bicycles,https://polebicycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2361/polebicycles.com
 Polygon,,http://www.polygonbikes.com/,true,,1989,,https://files.bikeindex.org/uploads/Ma/1104/www.polygonbikes.com
 Popal,,https://popal.nl,true,,,,https://files.bikeindex.org/uploads/Ma/2311/popal.nl
-Pope Manufacturing Company,,,true,,1878,,
+Pope Manufacturing Company,,,true,,1878,1915,
 Porsche,,https://www.porsche.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2304/www.porsche.com
 Portland Design Works,,https://ridepdw.com/,,,,,https://files.bikeindex.org/uploads/Ma/1530/ridepdw.com
 Poseidon,,https://www.poseidonbike.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1842/www.poseidonbike.com
@@ -1464,14 +1464,14 @@ POSST,,https://www.posst.bike,true,,,,https://files.bikeindex.org/uploads/Ma/210
 PostJoy,,https://postjoyebike.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1871/postjoyebike.com
 Power Grips,,https://www.powergrips.com/,,,,,https://files.bikeindex.org/uploads/Ma/718/www.powergrips.com
 PowerTap,,,,,,,
-Praxis,,https://praxiscycles.com/,true,,2007,,https://files.bikeindex.org/uploads/Ma/1738/praxiscycles.com
+Praxis,,https://praxiscycles.com/,,,2007,,https://files.bikeindex.org/uploads/Ma/1738/praxiscycles.com
 Premium,,http://www.premiumbmx.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1141/www.premiumbmx.com
 Prevelo,,https://prevelo.com/,true,,2016,,https://files.bikeindex.org/uploads/Ma/1664/prevelo.com
 Price,,http://www.price-bikes.ch/,true,,1999,,https://files.bikeindex.org/uploads/Ma/1375/www.price-bikes.ch
 Prime,,https://primebicycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2362/primebicycles.com
 Primo,,https://www.primobmx.com/,,,,,https://files.bikeindex.org/uploads/Ma/722/www.primobmx.com
 Primos Cycles,,https://primoscycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1907/primoscycles.com
-Primus Mootry,,,true,,,,
+Primus Mootry,,,true,,,2013,
 Princeton Tec,,https://princetontec.com/,,,,,https://files.bikeindex.org/uploads/Ma/723/princetontec.com
 Principia,,http://www.principia.dk/gb/,true,,,,https://files.bikeindex.org/uploads/Ma/975/www.principia.dk
 Priority Bicycles,,http://www.prioritybicycles.com/,true,,2012,,https://files.bikeindex.org/uploads/Ma/1390/www.prioritybicycles.com
@@ -1479,17 +1479,17 @@ Private Label,,https://www.citybicycleco.com/pages/private-label,true,,,,https:/
 Privateer,,https://www.privateerbikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2363/www.privateerbikes.com
 Pro-tec,,https://protecbrand.com/,,,,,https://files.bikeindex.org/uploads/Ma/724/protecbrand.com
 Problem Solvers,,https://problemsolversbike.com/,,,,,https://files.bikeindex.org/uploads/Ma/726/problemsolversbike.com
-Procycle Group,,https://en.wikipedia.org/wiki/Procycle_Group,true,,,,https://files.bikeindex.org/uploads/Ma/269/en.wikipedia.org
-Prodeco Tech,,,true,,,,
+Procycle Group,,https://en.wikipedia.org/wiki/Procycle_Group,true,,,2018,https://files.bikeindex.org/uploads/Ma/269/en.wikipedia.org
+Prodeco Tech,,,true,,,2018,
 Production Privée,,https://production-privee.com,true,,,,https://files.bikeindex.org/uploads/Ma/2364/production-privee.com
 Profile Design,,https://profile-design.com/,,,,,https://files.bikeindex.org/uploads/Ma/727/profile-design.com
 Profile Racing,,https://www.profileracing.com/,,,1979,,https://files.bikeindex.org/uploads/Ma/728/www.profileracing.com
-ProFlex,,,true,,,,
+ProFlex,,,true,,,1998,
 ProGold,,https://progoldmfr.com/,,,,,https://files.bikeindex.org/uploads/Ma/729/progoldmfr.com
 Prologo,,https://www.prologo.it/en,,,,,https://files.bikeindex.org/uploads/Ma/730/www.prologo.it
 Promax,,https://www.promaxcomponents.com/,,,,,https://files.bikeindex.org/uploads/Ma/731/www.promaxcomponents.com
 Propain,,https://www.propain-bikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1503/www.propain-bikes.com
-Propella,,https://www.propella.bike/,true,true,2015,,https://files.bikeindex.org/uploads/Ma/1898/www.propella.bike
+Propella,,https://www.propella.bike/,true,true,2015,2025,https://files.bikeindex.org/uploads/Ma/1898/www.propella.bike
 Prophete,,http://www.prophete.de/,true,,1908,,https://files.bikeindex.org/uploads/Ma/272/www.prophete.de
 Prospect Riding,,https://www.prospectriding.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2225/www.prospectriding.com
 PUBLIC bikes,,http://publicbikes.com/,true,,2010,,https://files.bikeindex.org/uploads/Ma/974/publicbikes.com
@@ -1527,7 +1527,7 @@ Raev,,https://raevbikes.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/
 Ragley,,http://ragleybikes.com/,true,,2008,,https://files.bikeindex.org/uploads/Ma/1666/ragleybikes.com
 Raleigh,,https://www.raleighusa.com/,true,,1885,,
 Ram,,http://www.ram-bikes.com/eng/,true,,,,https://files.bikeindex.org/uploads/Ma/997/www.ram-bikes.com
-Rambler,,http://en.wikipedia.org/wiki/Rambler_(bicycle),true,,1878,,https://files.bikeindex.org/uploads/Ma/278/en.wikipedia.org
+Rambler,,http://en.wikipedia.org/wiki/Rambler_(bicycle),true,,1878,1900,https://files.bikeindex.org/uploads/Ma/278/en.wikipedia.org
 Rambo,,https://www.rambobikes.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2155/www.rambobikes.com
 Rans Designs,,http://www.rans.com/,true,,,,https://files.bikeindex.org/uploads/Ma/279/www.rans.com
 Rapide,,,true,,,,
@@ -1572,7 +1572,7 @@ Ridstar,,https://ridstar.net/,true,true,,,https://files.bikeindex.org/uploads/Ma
 Riese & Müller,Riese and Muller,https://www.r-m.de,true,true,,,https://files.bikeindex.org/uploads/Ma/283/www.en.r-m.de
 Rift,,https://ridetherift.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1686/ridetherift.com
 Rifton,,https://www.rifton.com,true,,,,https://files.bikeindex.org/uploads/Ma/2310/www.rifton.com
-RIH,,http://www.rih.nl,true,,1921,2012,https://files.bikeindex.org/uploads/Ma/1001/www.rih.nl
+RIH,,http://www.rih.nl,true,,1921,,https://files.bikeindex.org/uploads/Ma/1001/www.rih.nl
 RIH Sport Amsterdam,,https://rihsport.com/,true,,1921,,https://files.bikeindex.org/uploads/Ma/1637/rihsport.com
 Ristretto,,https://www.ristretto.us,true,true,,,https://files.bikeindex.org/uploads/Ma/2159/www.ristretto.us
 Ritchey,,http://ritcheylogic.com/,true,,1973,,https://files.bikeindex.org/uploads/Ma/750/ritcheylogic.com
@@ -1583,7 +1583,7 @@ Rize,,https://rizebikes.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/
 Roadmaster,,http://www.roadmasterbikes.com/,true,,1936,,https://files.bikeindex.org/uploads/Ma/30/www.roadmasterbikes.com
 Roberts Cycles,,http://www.robertscycles.com/,true,,,,
 Robin Hood,,,true,,,,
-Robinson,,,true,,1978,2006,
+Robinson,,,true,,1978,2001,
 Rock Lobster,,http://www.rocklobstercycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1135/www.rocklobstercycles.com
 Rockrider,,,true,,,,
 RockShox,,https://www.sram.com/en/rockshox,,,1989,,https://files.bikeindex.org/uploads/Ma/752/www.sram.com
@@ -1611,14 +1611,14 @@ Rossignol,,https://www.rossignol.com/us/bikes.html,true,,,,https://files.bikeind
 Rossin,,https://rossinbikes.com/,true,,,,
 Rosso Motors,,https://www.rossomotors.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/2381/www.rossomotors.com
 Rotor,,https://rotorbike.com/,,,1994,,https://files.bikeindex.org/uploads/Ma/1770/rotorbike.com
-Rover Company,,,true,,,,
+Rover Company,,,true,,,2005,
 Rowbike,,http://www.rowbike.com/,true,,,,https://files.bikeindex.org/uploads/Ma/290/www.rowbike.com
 Royal,,,true,,,,
 RoyalBaby,RoyalBaby Cycle Beijing,https://www.royalbabyglobal.com/,true,,,,https://files.bikeindex.org/uploads/Ma/2475/www.royalbabyglobal.com
 Royce Union,,http://royceunionbikes.com/,true,,,,
 RSD,,https://rsdbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1662/rsdbikes.com
 RST,,https://rstsuspension.com/en/,true,,,,https://files.bikeindex.org/uploads/Ma/761/rstsuspension.com
-Rudge-Whitworth,,,true,,1894,,
+Rudge-Whitworth,,,true,,1894,1946,
 Rumble,,https://www.rumblemotors.com,true,,,,https://files.bikeindex.org/uploads/Ma/2278/www.rumblemotors.com
 Rundeer,,https://www.rundeers.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2236/www.rundeers.com
 Rune Bicycles,,https://www.runebicycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2035/www.runebicycles.com
@@ -1649,7 +1649,7 @@ SC Bicycles,,https://www.scbicycles.com/,true,,,,https://files.bikeindex.org/upl
 Scania AB,,https://en.wikipedia.org/wiki/Maskinfabriks-aktiebolaget_Scania,true,,1900,,https://files.bikeindex.org/uploads/Ma/295/en.wikipedia.org
 Scapin,,https://www.scapin.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1522/www.scapin.com
 Scarab Cycles,,https://www.scarabcycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2122/www.scarabcycles.com
-Scattante,,,true,,,,
+Scattante,,,true,,,2017,
 Schindelhauer,,http://www.schindelhauerbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1228/www.schindelhauerbikes.com
 Schlage,,https://www.schlage.com/en/home/products/999478.html,,,,,https://files.bikeindex.org/uploads/Ma/1663/www.schlage.com
 Schwalbe,,https://www.schwalbetires.com/SALE,,,1973,,https://files.bikeindex.org/uploads/Ma/768/www.schwalbetires.com
@@ -1659,17 +1659,17 @@ ScootStar,,https://scootstar.net,true,true,,,
 SCOR,,https://www.scor-mtb.com/,,,2021,,https://files.bikeindex.org/uploads/Ma/1762/www.scor-mtb.com
 SCOTT,Scott Sports,http://www.scott-sports.com/global/en/,true,,1986,,https://files.bikeindex.org/uploads/Ma/296/www.scott-sports.com
 SDG,,https://sdgcomponents.com/,,,,,https://files.bikeindex.org/uploads/Ma/770/sdgcomponents.com
-Sdream,,,true,,,,
+Sdream,,,true,,,2021,
 SE Bikes,,http://www.sebikes.com,true,,1977,,https://files.bikeindex.org/uploads/Ma/363/wwwsebikescom.png
 Seal Line,,https://www.seallinegear.com/,,,,,https://files.bikeindex.org/uploads/Ma/771/www.seallinegear.com
 Sears Roebuck,,,true,,,,
-Season,,https://www.facebook.com/SeasonBikeCo/,true,,,,https://files.bikeindex.org/uploads/Ma/1020/www.facebook.com
+Season,,https://www.facebook.com/SeasonBikeCo/,true,,,2016,https://files.bikeindex.org/uploads/Ma/1020/www.facebook.com
 Seattle Sports Company,,https://www.seattlesportsco.com/,,,1983,,https://files.bikeindex.org/uploads/Ma/772/www.seattlesportsco.com
 SeatyLock,,https://seatylock.com/,,,,,https://files.bikeindex.org/uploads/Ma/1565/seatylock.com
 Seemoon,,https://www.seemoonebike.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/2477/www.seemoonebike.com
 Segway,Segway Ninebot,https://store.segway.com/,true,true,1999,,https://files.bikeindex.org/uploads/Ma/1751/store.segway.com
 SEKA,,https://www.sekabikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/2370/www.sekabikes.com
-Sekai,,,true,,,,
+Sekai,,,true,,,1992,
 Sekine,,,true,,1973,1982,
 Selle Anatomica,,http://selleanatomica.com,,,2006,,https://files.bikeindex.org/uploads/Ma/1289/selleanatomicacom.png
 Selle Italia,,https://us.selleitalia.com/en/,,,1897,,https://files.bikeindex.org/uploads/Ma/773/us.selleitalia.com
@@ -1692,7 +1692,7 @@ Shengmilo,,https://www.shengmilo-bikes.com,true,true,,,
 Shengyi,,,true,true,2003,,
 Sherpani,,https://sherpani.com/,,,2002,,https://files.bikeindex.org/uploads/Ma/776/sherpani.com
 Shimano,,http://bike.shimano.com,true,,1921,,https://files.bikeindex.org/uploads/Ma/366/bikeshimanocom.png
-Shinola,,http://www.shinola.com/,true,,,2025,https://files.bikeindex.org/uploads/Ma/1096/www.shinola.com
+Shinola,,http://www.shinola.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1096/www.shinola.com
 Shogun,,,true,,1977,,
 Shredder,,http://lilshredder.com/,true,,,,
 Sidi,,https://www.sidi.com/en/,,,,,https://files.bikeindex.org/uploads/Ma/777/www.sidi.com
@@ -1726,7 +1726,7 @@ Smartmotion,,https://www.smartmotionbikes.com,true,true,,,https://files.bikeinde
 Smartravel,,https://www.smartravelor.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2296/www.smartravelor.com
 Smlro,,https://smlrobicycle.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2166/smlrobicycle.com
 Snapcycle,,https://snapcycle.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2213/snapcycle.com
-Social Bicycles,,,true,,,,
+Social Bicycles,,,true,,,2018,
 Softride,,,true,,,,
 Sohamo,,,true,,,,
 Sohrab Cycles,,http://www.sohrab-cycles.com/index.php,true,,,,https://files.bikeindex.org/uploads/Ma/303/www.sohrab-cycles.com
@@ -1757,10 +1757,10 @@ Speedco,,https://www.speedcobicycles.com/,true,,,,https://files.bikeindex.org/up
 Speedfil,,https://speedfil.com/,,,,,https://files.bikeindex.org/uploads/Ma/797/speedfil.com
 Speedplay,,http://www.speedplay.com/,,,1991,,https://files.bikeindex.org/uploads/Ma/1519/www.speedplay.com
 Speedvagen,,https://www.speedvagen.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1251/www.speedvagen.com
-Speedwell bicycles,,,true,,1882,,
+Speedwell bicycles,,,true,,1882,1965,
 Spherik,,https://spherik.com,true,,,,https://files.bikeindex.org/uploads/Ma/2391/spherik.com
 Spicer,,http://www.spicercycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1207/www.spicercycles.com
-SpiderTech,,https://www.spidertech.com/,true,,,,https://files.bikeindex.org/uploads/Ma/799/www.spidertech.com
+SpiderTech,,https://www.spidertech.com/,,,,,https://files.bikeindex.org/uploads/Ma/799/www.spidertech.com
 Splach,,https://splach.bike,true,true,,,https://files.bikeindex.org/uploads/Ma/2237/splach.bike
 Spooky,,https://www.wearespooky.com/,true,,,,https://files.bikeindex.org/uploads/Ma/953/www.wearespooky.com
 Sportneer,,https://sportneer.com/,,,2016,,https://files.bikeindex.org/uploads/Ma/1712/sportneer.com
@@ -1803,7 +1803,7 @@ Sterling Bicycle Co.,,,true,,,,
 Steve Potts,,http://www.stevepottsbicycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/983/www.stevepottsbicycles.com
 Steve Rex,Rex Cycles,https://rexcycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/2473/rexcycles.com
 Stevens,,https://www.stevensbikes.de/2021/index.php,true,,1991,,https://files.bikeindex.org/uploads/Ma/1108/www.stevensbikes.de
-Stevenson Custom Bicycles,,http://stevensoncustombikes.com/,true,,,,
+Stevenson Custom Bicycles,,http://stevensoncustombikes.com/,true,,,2023,
 Stilus,,,true,true,,,
 Stinner,,http://www.stinnerframeworks.com/,true,,2010,,https://files.bikeindex.org/uploads/Ma/1482/www.stinnerframeworks.com
 Stoemper,,http://stoemper.com/,true,,,,https://files.bikeindex.org/uploads/Ma/960/stoemper.com
@@ -1830,7 +1830,7 @@ Sturdy Cycles,,https://sturdycycles.co.uk,true,,,,https://files.bikeindex.org/up
 Sturmey-Archer,,https://www.sturmey-archer.com/,,,1902,,https://files.bikeindex.org/uploads/Ma/820/www.sturmey-archer.com
 Stålhästen,,https://www.stalhasten.se/,true,,2010,,https://files.bikeindex.org/uploads/Ma/1072/www.stalhasten.se
 Subrosa,,http://subrosabrand.com/,true,,,,https://files.bikeindex.org/uploads/Ma/821/subrosabrand.com
-Suelo,,http://suelobmx.com/,true,,,,
+Suelo,,http://suelobmx.com/,true,,,2016,
 Sugino,,https://www.suginoltd.co.jp/us/,,,1910,,https://files.bikeindex.org/uploads/Ma/823/www.suginoltd.co.jp
 Sun,Sun Seeker,http://sun.bike,true,,,,https://files.bikeindex.org/uploads/Ma/315/sun.bike
 Sunday,,http://www.sundaybikes.com,true,,2005,,https://files.bikeindex.org/uploads/Ma/355/wwwsundaybikescom.png
@@ -1870,7 +1870,7 @@ Taarnby,,http://n/a,true,,,,
 Tacx,,https://www.tacx.com/,,,,,https://files.bikeindex.org/uploads/Ma/835/www.tacx.com
 Tadpole,,,true,,,,
 Taga Bike,Taga,https://www.tagabike.eu/,true,,,,https://files.bikeindex.org/uploads/Ma/2474/www.tagabike.eu
-Takara,,,true,,,,
+Takara,,,true,,,1988,
 TakeMov,,https://takemovebike.com/,true,true,,,
 Talaria,,https://talariacanada.com/,true,true,,,https://files.bikeindex.org/uploads/Ma/1805/talariacanada.com
 Talisman Bikes,,,true,,,,
@@ -1891,7 +1891,7 @@ Tern,,http://www.ternbicycles.com/us/,true,,2011,,https://files.bikeindex.org/up
 Terra Trike,,http://www.terratrike.com/,true,,1997,,https://files.bikeindex.org/uploads/Ma/1306/www.terratrike.com
 TerraTrike,,https://www.terratrike.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1908/www.terratrike.com
 Terrible One,,http://www.terribleone.com,true,,1998,,https://files.bikeindex.org/uploads/Ma/1299/terribleonecom.png
-Terrot,,,true,,1890,,
+Terrot,,,true,,1890,1961,
 Terry,,http://www.terrybicycles.com/,true,,1985,,https://files.bikeindex.org/uploads/Ma/841/www.terrybicycles.com
 Tesway,,https://teswaybike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2254/teswaybike.com
 TET Cycles,Tom Teesdale Bikes,http://tetcycles.com/,true,,,,
@@ -1941,7 +1941,7 @@ Tracer,Tracer USA,https://www.tracerbikes.com,true,,,,https://files.bikeindex.or
 Track and Trail,,https://trackandtrail.in/,true,,,,https://files.bikeindex.org/uploads/Ma/1645/trackandtrail.in
 Trailcraft Cycles,,https://www.trailcraftcycles.com,true,,,,https://files.bikeindex.org/uploads/Ma/2312/www.trailcraftcycles.com
 Trailmate,,https://trailmate.com,true,,,,https://files.bikeindex.org/uploads/Ma/2410/trailmate.com
-Traitor,,https://www.facebook.com/traitorcycles/,true,,,,https://files.bikeindex.org/uploads/Ma/1271/www.facebook.com
+Traitor,,https://www.facebook.com/traitorcycles/,true,,,2018,https://files.bikeindex.org/uploads/Ma/1271/www.facebook.com
 Transit,,,true,,,,
 Transition Bikes,,http://www.transitionbikes.com/,true,,2001,,https://files.bikeindex.org/uploads/Ma/1019/www.transitionbikes.com
 TranzX,,https://na.tranzx.com/,,,,,https://files.bikeindex.org/uploads/Ma/856/na.tranzx.com
@@ -2040,7 +2040,7 @@ Versa,,,,,,,
 Vetra,,https://vetrapowersports.com,true,true,2025,,
 VEVOR,,https://www.vevor.com,true,,,,https://files.bikeindex.org/uploads/Ma/2382/www.vevor.com
 Via Velo,,https://viavelolock.com/,,,,,https://files.bikeindex.org/uploads/Ma/1581/viavelolock.com
-Viathon,,,true,,,,
+Viathon,,,true,,,2021,
 Vicini,,http://www.vicini.it,true,,,,https://files.bikeindex.org/uploads/Ma/1481/www.vicini.it
 Vicious Cycles,,https://metal-guru.com/pages/vicious-cycles,true,,,,https://files.bikeindex.org/uploads/Ma/2146/metal-guru.com
 Victoria,,https://www.victoria-bikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/2476/www.victoria-bikes.com
@@ -2050,16 +2050,16 @@ Vigore Kyoto,,https://vigore.co.jp,true,,,,https://files.bikeindex.org/uploads/M
 Vilano,,http://www.vilanobikes.com,true,,,,https://files.bikeindex.org/uploads/Ma/981/wwwvilanobikescom.png
 Villy Customs,,https://www.villycustom.com/,true,,,,https://files.bikeindex.org/uploads/Ma/337/www.villycustom.com
 Vincero Design,,http://www.vincero-design.com/,,,,,https://files.bikeindex.org/uploads/Ma/887/www.vincero-design.com
-Vindec High Riser,,,true,,1972,,
+Vindec High Riser,,,true,,1972,1980,
 Viner,,,true,,1947,,
 Vintage Electric,Vintage,https://www.vintageelectricbikes.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2160/www.vintageelectricbikes.com
 VIPCOO,,https://vipcoo.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2387/vipcoo.com
 Viral Bikes,,https://viral.bike,true,,,,https://files.bikeindex.org/uploads/Ma/2043/viral.bike
 Viribus,,https://viribusbikes.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1901/viribusbikes.com
 Virtue,,https://www.virtuecycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/956/www.virtuebike.com
-Viscount,,,true,,,,
+Viscount,,,true,,,1983,
 Vision,,http://www.visiontechusa.com/,true,,,,https://files.bikeindex.org/uploads/Ma/888/www.visiontechusa.com
-Vista,,,true,,,,
+Vista,,,true,,,1984,
 Vitesse,,https://kent.bike/,true,true,,,https://files.bikeindex.org/uploads/Ma/1887/kent.bike
 Vitilan,,https://www.vitilanebike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2242/www.vitilanebike.com
 Vittoria Shoes and Helmets,,https://vittoriashopus.com/,,,1976,,https://files.bikeindex.org/uploads/Ma/1659/vittoriashopus.com
@@ -2108,7 +2108,7 @@ Weinmann,,https://www.weinmanntek.com/,,,,,https://files.bikeindex.org/uploads/M
 Weize,,,true,,,,
 Wellgo,,https://en.wellgopedal.com/,,,1979,,https://files.bikeindex.org/uploads/Ma/896/en.wellgopedal.com
 Werhy,,,true,true,,,
-Western Flyer,,,true,,,,
+Western Flyer,,,true,,,1998,
 WeThePeople,We The People,https://wethepeoplebmx.de/,true,,1996,,https://files.bikeindex.org/uploads/Ma/342/wethepeoplebmx.de
 Wheels Manufacturing,,https://wheelsmfg.com/,,,1988,,https://files.bikeindex.org/uploads/Ma/897/wheelsmfg.com
 Wheelsmith,,,,,,,
@@ -2119,7 +2119,7 @@ Whispbar,,http://www.whispbar.com/,,,,,
 White Bros,,,,,,,
 White Industries,,http://www.whiteind.com/,,,1978,,https://files.bikeindex.org/uploads/Ma/1660/www.whiteind.com
 White Lightning,,http://www.whitelightningco.com/products/lubricants/clean-ride,,,,,https://files.bikeindex.org/uploads/Ma/903/www.whitelightningco.com
-Why Cycles,,,true,,,,
+Why Cycles,,,true,,,2023,
 Whyte,,https://whytebikes.com,true,,1999,,https://files.bikeindex.org/uploads/Ma/1931/whytebikes.com
 Wicked Thumb,,https://wickedthumb.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2185/wickedthumb.com
 Wike,,https://wikeinc.com,true,,,,
@@ -2131,7 +2131,7 @@ Willworx,,http://willworx.com/,,,,,https://files.bikeindex.org/uploads/Ma/906/wi
 Windhorse,,https://windhorse.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2421/windhorse.com
 Windone,,https://windone.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2439/windone.com
 Windsor,,http://www.windsorbicycles.com/,true,,,,
-Wing Bikes,,,true,true,,,
+Wing Bikes,,,true,true,,2026,
 Winora,,https://www.winora.com/,true,,1914,,https://files.bikeindex.org/uploads/Ma/932/www.winora.com
 Winspace,,https://winspace.com.au,true,,,,https://files.bikeindex.org/uploads/Ma/2150/winspace.com.au
 Winter Bicycles,,http://www.winterbicycles.com/,true,,,,https://files.bikeindex.org/uploads/Ma/1052/www.winterbicycles.com
@@ -2144,7 +2144,7 @@ Wondercross,,https://www.wondercross.com.au,true,,,,https://files.bikeindex.org/
 Woodman Components,,https://woodmancomponents.com/,,,,,https://files.bikeindex.org/uploads/Ma/1787/woodmancomponents.com
 Wooken,,https://wookenebike.com,true,true,,,https://files.bikeindex.org/uploads/Ma/2182/wookenebike.com
 Woom,,https://us.woombikes.com/,true,,2013,,https://files.bikeindex.org/uploads/Ma/1562/us.woombikes.com
-WordLock,,http://wordlock.com/,true,,2007,,https://files.bikeindex.org/uploads/Ma/1254/wordlock.com
+WordLock,,http://wordlock.com/,,,2007,,https://files.bikeindex.org/uploads/Ma/1254/wordlock.com
 WorkCycles,,http://www.workcycles.com/,true,,2003,,https://files.bikeindex.org/uploads/Ma/987/www.workcycles.com
 Worksman Cycles,,http://www.worksmancycles.com/,true,,1898,,https://files.bikeindex.org/uploads/Ma/346/www.worksmancycles.com
 Wraith Fabrication,,,true,,,,
