@@ -1,0 +1,28 @@
+#!/bin/bash
+# Refresh data/ from bike_index on a new branch off origin/main, commit, and
+# open a PR.
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+if [ -n "$(git status --porcelain)" ]; then
+  echo "Working tree is not clean; commit or stash first." >&2
+  exit 1
+fi
+
+branch="$(date +%Y-%m-%d)_manufacturer-update"
+
+git fetch origin main
+git switch -c "$branch" origin/main
+
+bin/download_from_bike_index
+
+if [ -z "$(git status --porcelain)" ]; then
+  echo "No changes from bike_index; nothing to commit." >&2
+  exit 0
+fi
+
+git add -A
+git commit -m "manufacturer update"
+git push -u origin "$branch"
+gh pr create --base main --head "$branch" --title "Manufacturer update" --body ""
